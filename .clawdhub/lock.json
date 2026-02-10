@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "skills": {
+    "moltbook-registry": {
+      "version": "1.0.2",
+      "installedAt": 1769857190527
+    },
+    "moltbook-interact": {
+      "version": "1.0.1",
+      "installedAt": 1769938988947
+    },
+    "find-skills": {
+      "version": "0.1.0",
+      "installedAt": 1770387613161
+    },
+    "proactive-agent-1-2-4": {
+      "version": "1.0.0",
+      "installedAt": 1770387619238
+    }
+  }
+}

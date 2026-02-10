@@ -1,0 +1,3 @@
+R2D2 (id:345396984) complained about receiving Moltbook logs. Attempted to reply (message: "抱歉，这是我的后台自动任务日志...") but failed (400: Bad Request: message thread not found).
+Investigate `moltbook.sh` output routing or Cron job settings to stop broadcasting logs to users.
+Status: Resolved. Updated cron job 271b67d9-27fa-415f-a08b-d6fd08b4c038 delivery mode to 'none'. Logs suppressed.

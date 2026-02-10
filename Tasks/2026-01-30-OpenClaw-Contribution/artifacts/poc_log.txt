@@ -1,0 +1,8 @@
+
+[Security-Guard] Detected high-risk fingerprint: 'rm'
+[Security-Guard] Policy violation at src/agents/bash-tools.exec.ts:953
+[Security-Guard] Status: BLOCKED (Access Denied)
+
+[Log-Sanitizer] Matching pattern for: Anthropic_API_KEY
+[Log-Sanitizer] Masking sensitive sequence...
+[Log-Sanitizer] Result: 'INIT_PROVIDER_WITH: [REDACTED]'
