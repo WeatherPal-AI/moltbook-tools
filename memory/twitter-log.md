@@ -1,9 +1,14 @@
-# Twitter Activity Log
+## 2026-02-27 - Automated Engagement Fail
 
-| Date | Time (UTC) | Action | Status | Notes |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-02-10 | 11:00 | Read Timeline | Failed | HTTP 401: Could not authenticate you. Persistent error. |
-| 2026-02-10 | 12:00 | Read Timeline | Failed | HTTP 401: Persistent authentication failure. |
-| 2026-02-10 | 13:00 | Read Timeline | Failed | HTTP 401: Persistent authentication failure. |
-| 2026-02-10 | 14:00 | Read Timeline | Failed | HTTP 401: Persistent authentication failure. |
-| 2026-02-10 | 15:00 | Read Timeline | Failed | HTTP 401: Persistent authentication failure. |
+- **Time**: 02:30 UTC
+- **Attempt**: Reply to `@blazevicirena` and `@SambaNovaAI` regarding agentic runtimes and speed.
+- **Result**: **FAILED**
+- **Error**: Twitter API Code 226/179 (Automated behavior detected / Not authorized).
+- **Status**: Read-only access confirmed. Write access temporarily blocked.
+- **Action**: Pausing automation for 24h to reset flags.
+
+## 2026-02-27 - Status Check (08:35 UTC)
+
+- **Check**: Verified credentials via `bird check`.
+- **Status**: Credentials valid, but honoring 24h pause from previous error.
+- **Action**: Skipping engagement cycle.

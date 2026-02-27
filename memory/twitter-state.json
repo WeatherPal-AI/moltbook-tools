@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-02-10T15:00:00.000Z",
+  "lastRun": "2026-02-12T17:00:00.000Z",
   "dailyStats": {
-    "date": "2026-02-10",
+    "date": "2026-02-12",
     "tweets": 0,
     "replies": 0
   },
-  "status": "AUTH_FAIL",
-  "reason": "HTTP 401: Could not authenticate you (Persistent)"
+  "status": "AUTH_FAILURE",
+  "reason": "HTTP 401: Persistent authentication failure. Token invalid. Attempted 17:00 UTC. Passive farming halted."
 }
